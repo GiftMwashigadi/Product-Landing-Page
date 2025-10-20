@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fffdf5;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #d32f2f;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+#header-img {
+  height: 50px;
+}
+
+#nav-bar {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+#hero {
+  padding: 120px 20px 60px;
+  text-align: center;
+  background: #ffebee;
+}
+
+#hero h1 {
+  font-size: 2.5rem;
+  color: #b71c1c;
+}
+
+#form {
+  margin-top: 20px;
+}
+
+#email {
+  padding: 10px;
+  width: 250px;
+  max-width: 90%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#submit {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background-color: #c62828;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#submit:hover {
+  background-color: #b71c1c;
+}
+
+#about {
+  padding: 60px 20px;
+  background: #f1f8e9;
+  text-align: center;
+}
+
+.features-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.feature {
+  background: white;
+  padding: 20px;
+  width: 250px;
+  border: 1px solid #c8e6c9;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#video-section {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #fff3e0;
+}
+
+#video {
+  width: 100%;
+  max-width: 560px;
+  height: 315px;
+}
+
+#order {
+  padding: 60px 20px;
+  background-color: #e8f5e9;
+  text-align: center;
+}
+
+.pricing-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.price-card {
+  background: white;
+  border: 1px solid #a5d6a7;
+  padding: 20px;
+  width: 250px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+@media (max-width: 768px) {
+  #nav-bar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .features-container,
+  .pricing-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #video {
+    height: auto;
+  }
+}
